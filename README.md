@@ -1,5 +1,5 @@
 Github: https://github.com/nrbran15/Project-Build-an-ML-Pipeline-Starter
-W&B: https://forge.coreweave.com/wandb/nrbran15-wgu/nyc_airbnb
+W&B: https://forge.coreweave.com/wandb/nrbran15-wgu/nyc_airbnb/overview
 
 # Build an ML Pipeline for Short-Term Rental Prices in NYC
 You are working for a property management company renting rooms and properties for short periods of 
